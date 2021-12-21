@@ -16,7 +16,7 @@ module  {
     %OH = memref.dim %arg2, %c1 : memref<?x?x?x?xf32> // OH
     %OW = memref.dim %arg2, %c0 : memref<?x?x?x?xf32> // OW
 
-    %OF = memref.dim %arg2, %c2 : memref<?x?x?x?xf32> //OF
+    %OF = memref.dim %arg2, %c2 : memref<?x?x?x?xf32> // OF
 
     affine.for %on = #map0(%c0) to #map(%ON) {           // on : 0-on(batch)
         affine.for %of = #map0(%c0) to #map0(%OF) {          // of : 0-of
