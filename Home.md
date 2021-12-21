@@ -66,7 +66,7 @@ module  {
         affine.for %arg5 = #map0(%c0) to #map0(%1) {   // a5 : 0-fw
           affine.for %arg6 = #map0(%c0) to #map1(%3) { // a6 : 0-up[ow/256]
           	
-          	// f4 = vector.load(filter[fh,fw])
+            // f4 = vector.load(filter[fh,fw])
             %4 = affine.vector_load %arg1[%arg4, %arg5] : memref<?x?xf32>, vector<1xf32> 	
             
             // vec.bcast(vector.load(filter[fh,fw])) 1-256
